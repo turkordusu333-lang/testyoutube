@@ -1,0 +1,13 @@
+{
+  "name": "Ahmet YouTube Plugins",
+  "description": "Benim YouTube kanalıma ait CloudStream eklentileri",
+  "manifestVersion": 1,
+  "plugins": [
+    {
+      "name": "Benim YouTube Kanalım",
+      "file": "plugins/ExampleProvider.cs3",
+      "version": 1,
+      "description": "YouTube kanalımdaki videolar"
+    }
+  ]
+}
